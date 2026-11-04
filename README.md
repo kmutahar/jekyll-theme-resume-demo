@@ -1,8 +1,8 @@
-# bilingual-jekyll-resume-demo
+# jekyll-theme-resume-demo
 
 Official live showcase and demonstration website for [**jekyll-theme-resume**](https://github.com/kmutahar/jekyll-theme-resume).
 
-Documentation for the theme, including a step-by-step tutorial, is in the [theme repository's docs](https://github.com/kmutahar/jekyll-theme-resume/tree/master/docs).
+Documentation for the theme, including a step-by-step tutorial, is in the [theme repository's docs](https://github.com/kmutahar/jekyll-theme-resume/tree/main/docs).
 
 Featuring Sherlock Holmes' consulting detective resume in 6 languages (English, Arabic, Spanish, French, German, Urdu) with full LTR/RTL support, dark mode toggle, and responsive layouts.
 
@@ -16,7 +16,7 @@ This site functions as a standalone consuming Jekyll site using `theme: jekyll-t
 
 ## Requirements
 
-- Ruby >= 3.3 (see `.ruby-version`; CI tests 3.3, 3.4, and 4.0)
+- Ruby >= 3.3 (see `.ruby-version`)
 - Bundler 2+
 
 ## Theme Version for This Demo
@@ -50,7 +50,7 @@ Run `bundle install` after moving checkouts or changing the Gemfile, then restar
 ```
 some-folder/
 ├── jekyll-theme-resume/
-└── bilingual-jekyll-resume-demo/   (this repo)
+└── jekyll-theme-resume-demo/   (this repo)
 ```
 
 Because dependency resolution depends on which local checkout exists on a given machine, `Gemfile.lock` is intentionally gitignored here rather than committed — a lockfile generated with a local path present wouldn't reproduce correctly on a machine (or CI runner) without it, and vice versa.
