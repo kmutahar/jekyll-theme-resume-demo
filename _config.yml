@@ -197,6 +197,12 @@ json_resume:
   languages: [] # Empty/missing: all configured languages
   privacy:
     export_contact_info: true # False removes email, phone, location, WhatsApp from JSON
+# /llms.txt linking each CV page and JSON Resume file (llmstxt.org).
+llms_txt:
+  enabled: true
+# /exports/<lang>/resume.txt and resume.md for pasting into ATS forms.
+ats_export:
+  enabled: true
 # Optional; social_links values remain URL strings.
 # social_usernames:
 #   github: octocat
